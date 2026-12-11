@@ -1,0 +1,6 @@
+---
+cilium_enabled: false
+
+cilium_helm_values_overrides:
+  devices: "wlan0"
+  k8sServiceHost: "{{ ansible_facts['hostname'] }}"

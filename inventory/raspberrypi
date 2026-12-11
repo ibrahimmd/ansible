@@ -49,6 +49,7 @@ pi5.lan
 
 # kubernetes
 [k3s]
+pi4.lan
 pi5.lan
 
 # plex media server

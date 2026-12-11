@@ -1,0 +1,3 @@
+---
+# if cni is set to `cilium`, set `cilium_enabled` to `true`
+k3s_cni: "flannel"
