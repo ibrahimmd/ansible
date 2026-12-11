@@ -26,5 +26,13 @@
     - ansible.builtin.include_role:
         name: ibrahimmd.homelab.flightaware
       when: inventory_hostname in groups['flightaware']
+    - ansible.builtin.include_role:
+        name: ibrahimmd.homelab.k3s
+      when: inventory_hostname in groups['k3s']
+    - ansible.builtin.include_role:
+        name: ibrahimmd.homelab.cilium
+      when:
+        - inventory_hostname in groups['k3s']
+        - k3s_cni == 'cilium'
 
   post_tasks:
